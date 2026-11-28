@@ -1,2 +1,3 @@
 # SuperOdom-mid70
 基于SuperOdom开源方案，对mid70的适配性实现
+使用无imu的单livox mid70通过纯激光slam方案实现建图与重定位
